@@ -435,7 +435,9 @@ module all_ribs() {
 // ---------------------------------------------------------------------------
 module outer_and_cradle() {
     union() {
-        difference() {
+        // Pre-render the cut shell so OpenCSG F5 preview displays the subtracted
+        // lofted polyhedra reliably without forcing CGAL on the ribs/end-wall union.
+        render(convexity = 8) difference() {
             flat_shell();
             end_wall_removals();
         }
