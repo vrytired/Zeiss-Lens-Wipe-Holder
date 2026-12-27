@@ -1,6 +1,6 @@
 # Parametric Zeiss Lens Wipe Holder
 
-A fully parametric OpenSCAD reconstruction of a desktop dispenser/organizer for individually wrapped Zeiss lens wipes (`Zeiss_Wipes_Holder_Parametric.scad`). Features smooth rolling-ball fillets on all top, bottom, and rib edges, tangent two-arc U-shaped end cradles for easy wipe grabbing, and automatic bay/rib layout that scales cleanly with overall length.
+A fully parametric OpenSCAD reconstruction of a desktop dispenser/organizer for individually wrapped Zeiss lens wipes (`Zeiss_Wipes_Holder_Parametric.scad`), inspired by [Junior_Barnes's Zeiss Lens Wipe Holder on Thingiverse](https://www.thingiverse.com/thing:5236982). Features smooth rolling-ball fillets on all top, bottom, and rib edges, tangent two-arc U-shaped end cradles for easy wipe grabbing, and automatic bay/rib layout that scales cleanly with overall length.
 
 ![Isometric Render](images/render-isometric.png)
 
@@ -98,6 +98,10 @@ All dimensions are in **millimetres** (`X` = length, `Y` = width, `Z` = height; 
 - **Orientation:** Flat on the bottom face (`Z = 0`) — no supports required
 - **Layer height:** `0.16–0.20 mm` (for smooth top/cradle fillets)
 - **Perimeters / Infill:** `3` perimeters (ensures solid `3 mm` walls with default `wall_thickness = 3`), `15–20%` infill
+
+## Acknowledgments
+
+- Design inspired by [Junior_Barnes's project on Thingiverse](https://www.thingiverse.com/thing:5236982).
 
 ## License
 
